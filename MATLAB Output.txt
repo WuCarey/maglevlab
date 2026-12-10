@@ -1,0 +1,26 @@
+GenerateLabDataFile
+[警告: Load failed: 函数或变量 'F' 无法识别。] 
+[> 位置：<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('GenerateLabDataFile', 'C:\Users\wucar\Documents\BaiduSyncdisk\Chengrui Wu\UM\Courses 26FA\EECS 460\Maglev Lab\Maglev_mfiles\GenerateLabDataFile.m', 11)" style="font-weight:bold">GenerateLabDataFile</a> (<a href="matlab: opentoline('C:\Users\wucar\Documents\BaiduSyncdisk\Chengrui Wu\UM\Courses 26FA\EECS 460\Maglev Lab\Maglev_mfiles\GenerateLabDataFile.m',11,0)">第 11 行</a>)] 
+Trying to run the script first ...
+Open loop poles: 
+   46.6905
+  -46.6905
+
+DC gain: 1.61415
+Type in a factor applied to the allowed minimum of pole real part absolute value, for the pole real parts: 25
+Type in absolute value of imaginary part of desired poles: 25
+Type in a factor applied to the allowed minimum of pole real part absolute value, for the additional real pole: 1
+K_p = -1.13816, K_d = -0.0193245, K_i = -0.657833
+Closed-loop poles of G * C:
+   1.0e+02 *
+
+  -9.2678 + 0.0000i
+  -0.3594 + 0.2411i
+  -0.3594 - 0.2411i
+  -0.0133 + 0.0000i
+
+Apply prefilter? (y/n): y
+GM = -5.15335 dB, PM = 43.9202, Wcg = 5.8346, Wcp = 61.0819
+Script running finished. Run this script again.
+GenerateLabDataFile
+diary off
